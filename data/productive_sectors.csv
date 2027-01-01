@@ -1,6 +1,7 @@
 period,indicator,value,unit,status,notes,source
-2026-H1,Merchandise exports,34.65,TND billion,actual,Up 9.0 percent year-on-year,INS
-2026-H1,Tourism receipts,3.3524,TND billion,actual,Up about 4.4 percent year-on-year,TAP reporting BCT indicators
+2026-11M,Merchandise exports,62.2778,TND billion,actual,Up 7.5 percent year-on-year,"INS, November 2026 foreign trade release"
+2026-12-20,Tourism receipts,8.0736,TND billion,actual,Cumulative to 20 December; up about 2.0 percent year-on-year,BCT daily indicators reported by TAP and La Presse
+2026-12-20,Workers income receipts,8.7675,TND billion,actual,Cumulative to 20 December; up about 3.0 percent year-on-year,BCT daily indicators reported by TAP and La Presse
 2025,Workers income receipts,11.4446,TND billion,actual,Up 15.2 percent,BCT Annual Report 2025
 2025,Phosphate and derivatives exports growth,15,percent,actual,Annual change,INS reported by TAP
 2026,Phosphate commercial production target,5.3,million tonnes,official target,Government target reported by TAP,TAP

@@ -20,10 +20,10 @@
       charts: {
         flow: {
           title: "Growth, prices and jobs",
-          subtitle: "2025 calendar-year observations",
+          subtitle: "Growth and inflation for 2025; unemployment latest available",
           labels: ["Real GDP growth", "Inflation", "Unemployment"],
           units: ["%", "%", "%"],
-          tunisia: [2.5, 5.7, 15.2],
+          tunisia: [2.7, 5.7, 15.0],
           peer: [4.9, 0.8, 13.0],
         },
         structure: {
@@ -31,7 +31,7 @@
           subtitle: "2025 estimates; percent of GDP",
           labels: ["Public debt", "Fiscal deficit", "Capital formation"],
           units: ["% of GDP", "% of GDP", "% of GDP"],
-          tunisia: [82.2, 5.2, 15.5],
+          tunisia: [82.5, 5.3, 15.5],
           peer: [68.2, 3.5, 30.9],
         },
       },
@@ -42,18 +42,18 @@
       charts: {
         flow: {
           title: "Growth, prices and jobs",
-          subtitle: "2025 observations; Jordan unemployment covers Jordanians",
+          subtitle: "Growth and inflation for 2025; unemployment latest available; Jordan covers Jordanians",
           labels: ["Real GDP growth", "Inflation", "Unemployment"],
           units: ["%", "%", "%"],
-          tunisia: [2.5, 5.7, 15.2],
+          tunisia: [2.7, 5.7, 15.0],
           peer: [2.8, 1.8, 21.3],
         },
         structure: {
           title: "Financing pressure and external buffers",
-          subtitle: "2025; debt definitions differ",
+          subtitle: "Debt and deficit for 2025; reserve cover latest available; debt definitions differ",
           labels: ["Public debt", "Fiscal deficit", "Reserve cover (months)"],
           units: ["% of GDP", "% of GDP", "months"],
-          tunisia: [82.2, 5.2, 3.2],
+          tunisia: [82.5, 5.3, 2.9],
           peer: [83.6, 5.0, 8.6],
         },
       },
@@ -67,7 +67,7 @@
           subtitle: "Latest references; Egypt uses fiscal-year growth and February 2026 inflation",
           labels: ["Real GDP growth", "Inflation", "Unemployment"],
           units: ["%", "%", "%"],
-          tunisia: [2.5, 5.7, 15.2],
+          tunisia: [2.7, 5.7, 15.0],
           peer: [4.4, 13.4, 6.4],
         },
         structure: {
@@ -75,7 +75,7 @@
           subtitle: "Debt at end-2025 reference periods; participation is latest available",
           labels: ["Public debt", "Labor-force participation"],
           units: ["% of GDP", "%"],
-          tunisia: [82.2, 45.9],
+          tunisia: [82.5, 44.6],
           peer: [82.5, 46.7],
         },
       },

@@ -3,7 +3,7 @@
 > Tunisia, measured clearly.
 
 [![Monthly update](https://img.shields.io/badge/update-monthly-e70013)](https://github.com/alabenkhlifa/TunStat)
-[![Data cut-off](https://img.shields.io/badge/data%20cut--off-30%20July%202026-087e8b)](https://github.com/alabenkhlifa/TunStat)
+[![Data cut-off](https://img.shields.io/badge/data%20cut--off-1%20January%202027-087e8b)](https://github.com/alabenkhlifa/TunStat)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4.3.3-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Chart.js](https://img.shields.io/badge/Chart.js-4.5.1-ff6384?logo=chartdotjs&logoColor=white)](https://www.chartjs.org/)
 [![Leaflet](https://img.shields.io/badge/Leaflet-1.9.4-199900?logo=leaflet&logoColor=white)](https://leafletjs.com/)
@@ -65,27 +65,28 @@ After GitHub Pages is enabled, the public site is available at:
 
 ## Latest snapshot
 
-Evidence cut-off: **30 July 2026**
+Evidence cut-off: **1 January 2027**
 
 | Indicator | Latest value |
 |---|---:|
-| Real GDP growth | +2.6% year on year, Q1 2026 |
-| Consumer inflation | 5.3%, June 2026 |
-| Unemployment | 15.0%, Q1 2026 |
-| Youth unemployment | 37.5%, Q1 2026 |
-| H1 trade deficit | TND 12.57bn |
-| FX reserve cover | 97 import days, 3 July 2026 |
+| Real GDP growth | +1.9% year on year, Q3 2026 |
+| Consumer inflation | 5.6%, November 2026 |
+| Unemployment | 15.0%, Q3 2026 |
+| Youth unemployment | 37.2%, Q3 2026 |
+| Trade deficit | TND 26.36bn, January–November 2026 |
+| FX reserve cover | 87 import days, end-2026 |
 | Banking-sector classified loans | 14.9%, end-2025 |
-| Energy independence | 34%, January–May 2026 |
-| Dam filling | Approximately 60%, June 2026 |
-| Public debt | 82.1% of GDP, end-2025 provisional |
+| Energy independence | 32%, January–October 2026 |
+| Dam filling | 46%, 23 October 2026 |
+| Public debt | 82.1% of GDP, end-2025 provisional (World Bank estimate: 82.5%) |
 | 2025 declared investment | TND 8.36bn |
+| 2026 international investment | TND 3.51bn, January–November 2026 |
 
 ## Research dossier
 
 1. [Executive summary](00-executive-summary.md)
 2. [Current economic snapshot](01-current-economic-snapshot.md)
-3. [Power system and July 2026 outages](02-power-system-and-outages.md)
+3. [Power system and 2026 outages](02-power-system-and-outages.md)
 4. [Public finance, expenses, debt and loans](03-public-finance-debt-and-loans.md)
 5. [Investment and major projects](04-investment-and-major-projects.md)
 6. [Diagnosis: what is holding Tunisia back](05-diagnosis.md)

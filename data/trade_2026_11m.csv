@@ -1,0 +1,6 @@
+indicator,jan_nov_2025_tnd_billion,jan_nov_2026_tnd_billion,change_percent,source
+Exports,57.9166,62.2778,7.5,"INS, November 2026 foreign trade release"
+Imports,78.0851,88.6359,13.5,"INS, November 2026 foreign trade release"
+Trade balance,-20.1685,-26.3582,30.7,"INS, November 2026 foreign trade release"
+Energy trade balance,-10.3084,-13.4631,30.6,"INS, November 2026 foreign trade release"
+Non-energy trade balance,-9.8601,-12.8951,30.8,"Calculated from INS totals"

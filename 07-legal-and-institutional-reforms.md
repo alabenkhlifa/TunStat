@@ -41,9 +41,9 @@ Any bill creating a permanent expenditure, tax exemption, guarantee or regulated
 
 ### Current foundation
 
-Law no. 2016-35 establishes the Central Bank statute. The 2026 Finance Law authorizes an exceptional direct facility as a derogation from article 25.
+Law no. 2016-35 establishes the Central Bank statute. The 2027 Finance Law authorizes a zero-interest direct facility of up to TND 9.8bn as a derogation from article 25; the equivalent 2026 ceiling was TND 11bn.
 
-Sources: [Central Bank statute](https://www.juridoc.tn/fr/document/loi-n--2016-35-du-25-avril-2016-portant-fixation-du-statut-de-la-banque-centrale-de-tunisie/3024), [2026 Finance Law](https://www.finances.gov.tn/sites/default/files/2026-01/115725.pdf).
+Sources: [Central Bank statute](https://www.juridoc.tn/fr/document/loi-n--2016-35-du-25-avril-2016-portant-fixation-du-statut-de-la-banque-centrale-de-tunisie/3024), [2027 Finance Law](https://www.finances.gov.tn/sites/default/files/2026-12/LF2027_compressed.pdf).
 
 ### Reform
 

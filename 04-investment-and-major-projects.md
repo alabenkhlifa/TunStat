@@ -6,6 +6,8 @@ Tunisia Investment Authority reported TND 8.356bn of declared investment in 2025
 
 Separately, international investment reported for 2025 reached TND 3.572bn. Within FDI, manufacturing represented 62.6%, services 18.8%, energy 16.3% and agriculture 2.4%. New foreign projects and expansions were also reported with expected jobs.
 
+In the first nine months of 2026, international investment reached TND 3.014bn, up 14.4% year on year. FDI accounted for TND 2.983bn: manufacturing 70.9%, energy 20.6%, services 6.7% and agriculture 1.8%. Non-energy FDI covered 710 operations, mobilized TND 2.368bn and reported 11,363 jobs. For January–November 2026 the Ministry of Economy and Planning reported international investment of TND 3.513bn, up 15.8% year on year.
+
 ![Tunisia investment indicators](charts/investment-2025.svg)
 
 These figures answer different questions:
@@ -27,9 +29,9 @@ Sources: [TIA 2025 declared investment](https://tia.gov.tn/en/news-details/tunis
 
 Gross fixed capital formation reached TND 26.76bn in 2025, up 5.4% in real terms, and the investment rate increased to 15.5% of GDP. The BCT forecasts TND 29.98bn and a 16.0% investment rate in 2026. Services represented 51.1% of 2025 GFCF, industry 27.6%, collective equipment 16.4% and agriculture 4.9%.
 
-Realized FDI rose from TND 2.70bn in 2024 to TND 3.51bn in 2025. First-quarter 2026 FDI reached TND 824.4m, up 17.2% year on year. The missing measure is a cohort conversion rate that follows the same declared projects through operation; dividing total FDI by total declarations would mix different concepts and projects.
+Realized FDI rose from TND 2.70bn in 2024 to TND 3.51bn in 2025. In the first nine months of 2026 FDI reached TND 2.98bn, up 15.6% year on year, with manufacturing absorbing 70.9% of the total. The missing measure is a cohort conversion rate that follows the same declared projects through operation; dividing total FDI by total declarations would mix different concepts and projects.
 
-Sources: [BCT Annual Report 2025](https://www.bct.gov.tn/bct/siteprod/documents/RA_2025_fr.pdf), [FIPA Q1 2026 results reported by TAP](https://www.tap.info.tn/fr/Portail-%C3%A0-la-Une-FR-top/20168744-hausse-des).
+Sources: [BCT Annual Report 2025](https://www.bct.gov.tn/bct/siteprod/documents/RA_2025_fr.pdf), [FIPA September 2026 results](https://www.tunisiaonlinenews.com/tunisia-international-investments-exceed-3-billion-dinars-by-end-september-2026/), [Ministry of Economy and Planning, 11-month investment, reported by TAP](https://www.nessma.tv/en/business/actu/foreign-investments-in-tunisia-up-158-over-11-months/614324).
 
 ## Major-project portfolio
 
@@ -176,6 +178,6 @@ When financing is tight, categories 1–4 should not be cut proportionally with 
 9. Disclose customs processing times and inspection rates.
 10. Measure realized capital and operational jobs after two years, not only announced jobs.
 
-The government’s 2026 target of TND 4bn in foreign investment should be treated as an intention. The credible performance measure is the verified flow and the percentage that becomes productive operating capacity.
+The government’s 2026 target of TND 4bn in foreign investment should be treated as an intention: international investment reached TND 3.51bn in January–November. The credible performance measure is the verified flow and the percentage that becomes productive operating capacity.
 
 Source: [TAP on the 2026 foreign-investment target](https://www.tap.info.tn/en/Portal-Top-News-EN/19985948-foreign-investment).

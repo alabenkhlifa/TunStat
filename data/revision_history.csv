@@ -1,12 +1,24 @@
 release_id,release_date,dataset,metric,change_type,previous_value,new_value,reason,source_url
-2026-07,2026-07-29,macro_dashboard,Real GDP growth,updated,,2.6% year on year Q1 2026,New INS quarterly release,https://www.ins.tn/
-2026-07,2026-07-29,trade_h1_2026,Trade deficit,updated,,TND 12.57bn H1 2026,New INS half-year trade release,https://www.ins.tn/
-2026-07,2026-07-29,external_liquidity,Reserve cover,updated,121 days end-2024,97 days on 3 July 2026,New dated BCT reserve observation,https://www.bct.gov.tn/
+2027-01,2027-01-01,country_comparisons_2025,Tunisia 2025 estimates,updated,2.5% growth; 82.2% debt; 5.2% deficit,2.7% growth; 82.5% debt; 5.3% deficit,World Bank October 2026 estimates,https://thedocs.worldbank.org/en/doc/65cf93926fdb3ea23b72f277fc249a72-0500042021/related/mpo-tun.pdf
+2027-01,2027-01-01,electricity_reliability,Summer capacity deficit,added,,"About 1,800 MW at summer 2026 peak",Ministerial statement to parliament,https://www.lapresse.tn/2026/12/31/electricite-pres-de-1-000-mw-de-capacite-supplementaire-prevus-pour-lete-2027/
+2027-01,2027-01-01,energy_oct_2026,Energy independence,updated,34% Jan-May 2026,32% Jan-Oct 2026,New Energy Ministry monthly report,https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__octobre_2026.pdf
+2027-01,2027-01-01,external_liquidity,Current-account balance,updated,-2.3% of GDP 2025,-4.3% of GDP Jan-Nov 2026,BCT December 2026 board release,https://www.publicnow.com/view/29786357347E329A60AADB43550E9D23E3A6B7C1?1798710413=
+2027-01,2027-01-01,external_liquidity,Reserve cover,updated,97 days on 3 July 2026,87 days at end-2026,New BCT daily indicator observation,https://news-tunisia.tunisienumerique.com/tunisia-tourism-revenue-and-remittances-rise-as-foreign-currency-reserves-fall-to-87-days-of-imports/
+2027-01,2027-01-01,fiscal_cash_risks,2027 budget plan,added,,Revenue TND 54.28bn; expenditure TND 68.90bn,2027 Finance Law published,https://www.finances.gov.tn/sites/default/files/2026-12/LF2027_compressed.pdf
+2027-01,2027-01-01,investment_execution,Foreign direct investment,updated,TND 0.82bn Q1 2026,TND 2.98bn 9M 2026; TND 3.51bn international investment 11M,New FIPA and ministry releases,https://www.nessma.tv/en/business/actu/foreign-investments-in-tunisia-up-158-over-11-months/614324
+2027-01,2027-01-01,labour_2026q3,Unemployment,updated,15.0% Q1 2026,"15.0% Q3 2026; youth 37.2%, graduates 24.6%",New INS quarterly release,https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-troisieme-trimestre-2026
+2027-01,2027-01-01,macro_dashboard,Headline inflation,updated,5.3% June 2026,5.6% November 2026,New INS monthly CPI release,https://www.ins.tn/publication/indice-des-prix-la-consommation-novembre-2026
+2027-01,2027-01-01,macro_dashboard,Real GDP growth,updated,2.5% 2026 forecast,2.3% 2026 forecast,World Bank October 2026 outlook,https://thedocs.worldbank.org/en/doc/65cf93926fdb3ea23b72f277fc249a72-0500042021/related/mpo-tun.pdf
+2027-01,2027-01-01,trade_2026_11m,Trade deficit,updated,TND 12.57bn H1 2026,TND 26.36bn Jan-Nov 2026,New INS monthly trade release,https://www.ins.tn/publication/commerce-exterieur-aux-prix-courants-novembre-2026
+2027-01,2027-01-01,water_security,Dam filling rate,updated,60% June 2026,46% on 23 October 2026,Latest precise public estimate reviewed,https://www.webdo.tn/fr/actualite/national/barrages-les-reserves-atteignent-1075-milliard-de-metres-cubes/406031/
 2026-07,2026-07-29,banking_health_2025,Classified loans,updated,,14.9% end-2025,Added BCT 2025 banking observation,https://www.bct.gov.tn/
+2026-07,2026-07-29,budget_history,Expense history,added,,2022-2025 series,Added Ministry of Finance historical expense series,https://www.finances.gov.tn/fr/les-indicateurs/depenses
+2026-07,2026-07-29,country_comparisons,Morocco Jordan Egypt,added,,32 comparable observations,Added definition-aware country comparison dataset,./data/country_comparisons_2025.csv
+2026-07,2026-07-29,debt_calendar,Debt service,added,,2022-2026 annual schedule,Added actual and planned aggregate debt-service calendar,https://www.finances.gov.tn/fr/les-indicateurs/depenses
 2026-07,2026-07-29,energy_may_2026,Energy independence,updated,39% Jan-May 2025,34% Jan-May 2026,New Ministry of Energy period comparison,https://www.energiemines.gov.tn/
+2026-07,2026-07-29,external_liquidity,Reserve cover,updated,121 days end-2024,97 days on 3 July 2026,New dated BCT reserve observation,https://www.bct.gov.tn/
+2026-07,2026-07-29,macro_dashboard,Real GDP growth,updated,,2.6% year on year Q1 2026,New INS quarterly release,https://www.ins.tn/
 2026-07,2026-07-29,major_projects,Water Security and Resilience Program,added,,US$332.5m phase 1,World Bank approval added to portfolio,https://www.worldbank.org/en/news/press-release/2026/04/01/tunisia-major-push-to-strengthen-water-security-and-resilience
 2026-07,2026-07-29,metric_health_reference,Health definitions,methodology,,103 metric references,Added explicit healthy watch stress gap and context definitions,./data/metric_health_reference.csv
-2026-07,2026-07-29,country_comparisons,Morocco Jordan Egypt,added,,32 comparable observations,Added definition-aware country comparison dataset,./data/country_comparisons_2025.csv
 2026-07,2026-07-29,regional_dashboard,Governorate map,added,,24 governorates,Added official coordinates and dated regional observations,./data/regional_dashboard.csv
-2026-07,2026-07-29,budget_history,Expense history,added,,2022-2025 series,Added Ministry of Finance historical expense series,https://www.finances.gov.tn/fr/les-indicateurs/depenses
-2026-07,2026-07-29,debt_calendar,Debt service,added,,2022-2026 annual schedule,Added actual and planned aggregate debt-service calendar,https://www.finances.gov.tn/fr/les-indicateurs/depenses
+2026-07,2026-07-29,trade_h1_2026,Trade deficit,updated,,TND 12.57bn H1 2026,New INS half-year trade release,https://www.ins.tn/

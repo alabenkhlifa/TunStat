@@ -35,34 +35,34 @@ Fuel represented 61.3% of the subsidy total, basic goods 32.8% and transport 5.9
 
 If payment coverage or accuracy falls below the safeguard threshold, the next price adjustment should be postponed.
 
-## The 2026 budget and why totals differ
+## The 2027 budget and why totals differ
 
-The 2026 Finance Law authorizes:
+The 2027 Finance Law, published on 10 December 2026, authorizes:
 
-- TND 52.560bn in budget revenue:
-  - TND 47.773bn tax revenue;
-  - TND 4.437bn non-tax revenue; and
+- TND 54.280bn in budget revenue:
+  - TND 49.600bn tax revenue;
+  - TND 4.330bn non-tax revenue; and
   - TND 0.350bn grants.
-- TND 63.575bn in budget expenditure.
-- TND 27.064bn in cash and borrowing resources:
-  - TND 6.808bn external borrowing;
-  - TND 19.056bn domestic borrowing; and
-  - TND 1.200bn Treasury resources.
+- TND 68.895bn in budget expenditure.
+- TND 28.122bn in Treasury resources:
+  - TND 19.845bn domestic borrowing;
+  - TND 6.877bn external borrowing; and
+  - TND 1.400bn non-borrowing Treasury resources.
 
 The uses of this financing include:
 
-- TND 11.015bn budget financing;
-- TND 7.932bn domestic principal repayment;
-- TND 7.917bn external principal repayment; and
-- TND 0.200bn Treasury loans and advances.
+- TND 14.615bn budget financing;
+- TND 6.823bn domestic principal repayment;
+- TND 6.484bn external principal repayment; and
+- TND 0.200bn net Treasury loans and advances.
 
-The Ministry’s headline total state budget of TND 79.624bn includes debt and Treasury operations, while the TND 63.575bn figure is budget expenditure. The two should not be described as contradictory or compared without their definitions.
+The budget assumes 3.1% growth, 5.2% inflation, a stable dinar and an average Brent price of US$80 per barrel. The Ministry’s broader headline state budget of about TND 82.4bn includes debt and Treasury operations, while the TND 68.895bn figure is budget expenditure. The two should not be compared without their definitions. The law authorizes a new state-guarantee ceiling of TND 9.0bn and a zero-interest Central Bank facility of up to TND 9.8bn.
 
-Source: [2026 Finance Law, Law no. 2025-17](https://www.finances.gov.tn/sites/default/files/2026-01/115725.pdf), [Ministry of Finance budget summary](https://www.finances.gov.tn/fr?Itemid=449&id=298&lang=ar-AA&option=com_content&view=article).
+Source: [2027 Finance Law, Law no. 2026-22](https://www.finances.gov.tn/sites/default/files/2026-12/LF2027_compressed.pdf).
 
 ### Current cash-data gap
 
-The 2026 budget plan is public, but no 2026 monthly execution bulletin was available in the reviewed Ministry publication list by the evidence cut-off. Current consolidated figures were also not found for government arrears, actual drawdown of the BCT facility, outstanding state guarantees, probability-weighted guarantee loss or priority-project capital execution. These are recorded as unavailable in [fiscal cash and risks](data/fiscal_cash_risks.csv), not inferred from authorization ceilings.
+The 2027 budget plan is public, but no annual 2026 execution bulletin was available in the reviewed Ministry publication list by the evidence cut-off. Current consolidated figures were also not found for government arrears, actual drawdown of the BCT facility, outstanding state guarantees, probability-weighted guarantee loss or priority-project capital execution. These are recorded as unavailable in [fiscal cash and risks](data/fiscal_cash_risks.csv), not inferred from authorization ceilings.
 
 ## Debt stock and service
 
@@ -97,11 +97,11 @@ Source: [Ministry of Finance fiscal publications](https://www.finances.gov.tn/fr
 
 ### Sovereign budget financing
 
-The 2026 Finance Law relies more heavily on domestic than external borrowing. This increases the risk of crowding out private credit and concentrating sovereign exposure in local banks. Domestic funding reduces direct exchange-rate risk, but it is not free: it can raise rates, shorten maturities and tie bank balance sheets to the state.
+The 2027 Finance Law relies more heavily on domestic than external borrowing: TND 19.85bn domestic versus TND 6.88bn external. This increases the risk of crowding out private credit and concentrating sovereign exposure in local banks. Domestic funding reduces direct exchange-rate risk, but it is not free: it can raise rates, shorten maturities and tie bank balance sheets to the state.
 
 ### Direct central-bank financing
 
-Article 12 of the 2026 Finance Law authorizes an exceptional zero-interest Central Bank facility of up to TND 11bn, repayable over 15 years with a three-year grace period, as an exception to article 25 of the Central Bank statute.
+Article 12 of the 2027 Finance Law authorizes a zero-interest Central Bank facility of up to TND 9.8bn, repayable over 15 years with a three-year grace period, as an exception to article 25 of the Central Bank statute. The equivalent ceiling in the 2026 Finance Law was TND 11bn.
 
 This reduces near-term cash pressure, but it does not remove the underlying fiscal cost. If used repeatedly or without sterilization, monetary financing can increase inflation, pressure reserves, weaken the dinar and reduce confidence in monetary policy. Required safeguards should include:
 
@@ -191,8 +191,8 @@ The investment floor is a proposal and should be refined after a classification 
 8. Publish a sovereign guarantee registry and probability-weighted expected loss.
 9. Perform annual stress tests for slower growth, higher energy prices, a weaker dinar and public-enterprise calls.
 
-## Small 2026 financing lines: useful but not macro reform
+## Small financing lines: useful but not macro reform
 
-The Finance Law includes targeted lines such as TND 15m for disadvantaged regions, TND 35m for community companies, TND 10m for SME working capital, TND 23m for interest-free self-financing without collateral, and TND 10m for small farmers. It also provides interest support for qualifying productive SME investment loans.
+The 2027 Finance Law includes targeted lines such as TND 10m for startup equity financing and TND 10m for working-capital loans to small firms active for no more than three years, alongside social-contribution support for new small employers.
 
 These measures may help specific beneficiaries, but their scale is small relative to credit demand and public borrowing. They should be evaluated on repayment, survival, jobs, additionality and geographic access. A subsidized loan that would have been made anyway is not additional investment.

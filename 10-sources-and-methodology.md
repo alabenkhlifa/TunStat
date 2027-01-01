@@ -2,7 +2,7 @@
 
 ## Cut-off and approach
 
-Research was completed through **29 July 2026**. The dossier prioritizes:
+Research was completed through **1 January 2027**. The dossier prioritizes:
 
 1. Tunisian statistical, ministerial, parliamentary, legal and utility sources;
 2. primary multilateral and development-finance sources;
@@ -37,27 +37,26 @@ Calendar years, fiscal years, debt perimeters and labor definitions can differ. 
 
 ### National Institute of Statistics
 
-- [Consumer prices, June 2026](https://www.ins.tn/publication/indice-des-prix-la-consommation-juin-2026)
-- [GDP, first quarter 2026](https://www.ins.tn/publication/la-croissance-economique-au-premier-trimestre-2026)
-- [Employment and unemployment, first quarter 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-premier-trimestre-2026)
-- [Foreign trade at current prices, June 2026](https://www.ins.tn/publication/commerce-exterieur-aux-prix-courants-juin-2026)
+- [Consumer prices, November 2026](https://www.ins.tn/publication/indice-des-prix-la-consommation-novembre-2026)
+- [GDP, third quarter 2026](https://www.ins.tn/publication/la-croissance-economique-au-troisieme-trimestre-2026)
+- [Employment and unemployment, third quarter 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-troisieme-trimestre-2026)
+- [Foreign trade at current prices, November 2026](https://www.ins.tn/publication/commerce-exterieur-aux-prix-courants-novembre-2026)
 
 ### Central Bank and official reporting
 
 - [BCT Annual Report 2025](https://www.bct.gov.tn/bct/siteprod/documents/RA_2025_fr.pdf)
 - [BCT SDMX statistical portal](https://gosdmx.bct.gov.tn/gosdmx/pnrd?lang=FR)
 - [Prime Ministry: BCT 2025 annual report presented to Head of Government](https://www.pm.gov.tn/fr/article/finances-le-rapport-annuel-de-la-banque-centrale-pour-lannee-2025-remis-la-cheffe-du)
-- [TAP summary of foreign-exchange reserves](https://www.tap.info.tn/en/Portal-Economy/20134345-foreign-exchange)
+- [BCT board press release, 30 December 2026](https://www.publicnow.com/view/29786357347E329A60AADB43550E9D23E3A6B7C1?1798710413=)
+- [BCT reserves, tourism and remittances to end-2026](https://news-tunisia.tunisienumerique.com/tunisia-tourism-revenue-and-remittances-rise-as-foreign-currency-reserves-fall-to-87-days-of-imports/)
 - [TAP summary of bank and financial-institution lending](https://www.tap.info.tn/en/Portal-Headlines/20369052-bct-report)
-- [TAP: reserves at 97 import days, 3 July 2026](https://www.tap.info.tn/en/Portal-Headlines/20357134-forex-reserves-drop)
-- [TAP: tourism receipts through June 2026](https://www.tap.info.tn/en/Portal-Headlines/20383154-tourism-revenues)
-- [TAP: remittances and tourism through 20 July 2026](https://www.tap.info.tn/en/Portal-Economy/20420199-workers)
+- [BCT board release, 30 December 2026](https://www.publicnow.com/view/29786357347E329A60AADB43550E9D23E3A6B7C1?1798710413=)
 
-The BCT annual report is the primary source for end-2025 reserves, external debt, capital formation, bank capital, liquidity, asset quality, credit allocation and public-sector exposure. Daily indicators reported by TAP were used where they post-date the annual report.
+The BCT annual report is the primary source for end-2025 reserves, external debt, capital formation, bank capital, liquidity, asset quality, credit allocation and public-sector exposure. Daily indicators reported by TAP and La Presse were used where they post-date the annual report, together with the 30 December 2026 board release.
 
 ### Multilateral outlooks
 
-- [World Bank Macro Poverty Outlook, Tunisia, April 2026](https://documents1.worldbank.org/curated/en/099635304152611739/pdf/IDU-5b2c845c-675f-43d2-8411-9d2c38f7624b.pdf)
+- [World Bank Macro Poverty Outlook, Tunisia, October 2026](https://thedocs.worldbank.org/en/doc/65cf93926fdb3ea23b72f277fc249a72-0500042021/related/mpo-tun.pdf)
 - [World Bank Tunisia country page](https://www.worldbank.org/ext/en/country/tunisia)
 - [African Development Bank Tunisia Economic Outlook, June 2026](https://www.afdb.org/en/countries/north-africa-tunisian-republic/tunisia-economic-outlook)
 
@@ -67,7 +66,8 @@ The World Bank forecast was used for the consistent 2023–2028 macro table. INS
 
 ### Official energy data
 
-- [Energy situation through May 2026](https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__mai_2026.pdf)
+- [Energy situation through October 2026](https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__octobre_2026.pdf)
+- [Parliamentary statement on the summer capacity gap and 2027 plan](https://www.lapresse.tn/2026/12/31/electricite-pres-de-1-000-mw-de-capacite-supplementaire-prevus-pour-lete-2027/)
 - [Energy Ministry key indicators](https://www.energiemines.gov.tn/fr/accueil/)
 - [STEG press releases](https://www.steg.com.tn/fr/page/communiqu%C3%A9s-de-presse)
 
@@ -95,7 +95,7 @@ No complete public real-time series for reserve margin, forced generation outage
 
 ## Public finance and debt sources
 
-- [2026 Finance Law, official PDF](https://www.finances.gov.tn/sites/default/files/2026-01/115725.pdf)
+- [2027 Finance Law, official PDF](https://www.finances.gov.tn/sites/default/files/2026-12/LF2027_compressed.pdf)
 - [Ministry of Finance 2026 budget summary](https://www.finances.gov.tn/fr?Itemid=449&id=298&lang=ar-AA&option=com_content&view=article)
 - [Ministry of Finance fiscal publications](https://www.finances.gov.tn/fr/cadre-reglementaire-2)
 - [Provisional 2025 budget execution PDF](https://www.finances.gov.tn/sites/default/files/2026-02/R%C3%A9sultats%20provisoires%20de%20l%27ex%C3%A9cution%20du%20Budget%20%C3%A0%20fin%20D%C3%A9cembre%202025.pdf)
@@ -108,7 +108,9 @@ The 2025 expense, subsidy, debt-stock and debt-service charts were transcribed f
 - [TIA 2025 annual bulletin](https://tia.gov.tn/storage/app/media/00_All_TunisiaInvestmentAuthority_2026/Stats/BULLETIN%20ANNUEL%202025.pdf)
 - [FIPA 2025 international-investment results reported by TAP](https://www.tap.info.tn/en/Portal-Top-News-EN/19985964-tunisia-over-tnd)
 - [FIPA 2026 target reported by TAP](https://www.tap.info.tn/en/Portal-Top-News-EN/19985948-foreign-investment)
-- [FIPA Q1 2026 international investment reported by TAP](https://www.tap.info.tn/fr/Portail-%C3%A0-la-Une-FR-top/20168744-hausse-des)
+- [FIPA September 2026 results](https://www.tunisiaonlinenews.com/tunisia-international-investments-exceed-3-billion-dinars-by-end-september-2026/)
+- [International investment 11M 2026](https://www.nessma.tv/en/business/actu/foreign-investments-in-tunisia-up-158-over-11-months/614324)
+
 - [EBRD Tunisia Country Strategy 2026–2031](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/country-strategies/tunisia/tunisia-country-strategy-2026-31.pdf)
 
 Declared investment and recorded international investment were deliberately charted in separate panels.
@@ -131,7 +133,7 @@ Published ELMED costs differ by source and date, approximately €850m and €92
 - [World Bank Water Security and Resilience Program, April 2026](https://www.worldbank.org/en/news/press-release/2026/04/01/tunisia-major-push-to-strengthen-water-security-and-resilience)
 - [World Bank irrigation-water project appraisal](https://documents1.worldbank.org/curated/en/099020626172042635/pdf/P511719-ba379039-6898-4c94-ae53-0a713d6fd43a.pdf)
 - [World Bank Tunisia financing portfolio](https://financesone.worldbank.org/countries/tunisia)
-- [TAP: dam filling at approximately 60%, June 2026](https://www.tap.info.tn/en/Portal-Economy/20320889-dam-filling-rate-at)
+- [Dam filling at 46% on 23 October 2026](https://www.webdo.tn/fr/actualite/national/barrages-les-reserves-atteignent-1075-milliard-de-metres-cubes/406031/)
 
 The 23% potable-water and 30% public-irrigation physical-loss figures are project-document baselines, not a recurring audited national service series. Dam filling is a dated national estimate and does not measure groundwater, water quality or continuity.
 
@@ -149,8 +151,8 @@ Government designation as a “strategic project” was classified as pipeline/p
 
 ## Banking, household, labor and SOE sources
 
-- [INS employment and unemployment, Q1 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-premier-trimestre-2026)
-- [World Bank Macro Poverty Outlook, Tunisia, April 2026](https://documents1.worldbank.org/curated/en/099635304152611739/pdf/IDU-5b2c845c-675f-43d2-8411-9d2c38f7624b.pdf)
+- [INS employment and unemployment, Q3 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-troisieme-trimestre-2026)
+- [World Bank Macro Poverty Outlook, Tunisia, October 2026](https://thedocs.worldbank.org/en/doc/65cf93926fdb3ea23b72f277fc249a72-0500042021/related/mpo-tun.pdf)
 - [Ministry of Finance state-enterprise report page](https://www.finances.gov.tn/fr/document/le-rapport-sur-les-entreprises-publiques-ar)
 - [Ministry of Finance state-guarantee definition](https://www.finances.gov.tn/fr/dette-garantie)
 
@@ -211,7 +213,7 @@ Primary energy resources divided by primary energy demand. The Energy Ministry r
 
 ### Electricity production mix
 
-Domestic generation through May 2026. Imported electricity is reported separately as a share of local-market availability and is not included as domestic production.
+Domestic generation through October 2026. Imported electricity is reported separately as a share of local-market availability and is not included as domestic production.
 
 ### Project status
 
@@ -221,7 +223,7 @@ Status is based on the latest reviewed evidence. “Financed” does not mean �
 
 The dossier calculates only simple, reproducible values:
 
-- H1 non-energy deficit = total deficit − energy deficit;
+- January–November non-energy deficit = total deficit − energy deficit;
 - investment “other” = declared total − reported industry − services − renewables;
 - chart shares and year-on-year differences from published values; and
 - principal/interest shares of debt service.
@@ -230,7 +232,7 @@ Calculated values are labeled in the CSV files and chart notes.
 
 ## Limitations
 
-- The cut-off is a point in time; July electricity operations and project status can change quickly.
+- The cut-off is a point in time; summer electricity operations and project status can change quickly.
 - Some official data are provisional.
 - No complete public outage microdata were found.
 - Public-enterprise consolidated audited accounts and cross-arrears were not available in one reviewed source.
@@ -244,14 +246,14 @@ Calculated values are labeled in the CSV files and chart notes.
 ## Data files
 
 - [Macroeconomic dashboard](data/macro_dashboard.csv)
-- [Labor indicators](data/labour_2026q1.csv)
+- [Labor indicators](data/labour_2026q3.csv)
 - [2025 budget expenses](data/budget_expenses_2025.csv)
 - [2025 subsidies](data/subsidies_2025.csv)
 - [2025 public debt](data/public_debt_2025.csv)
 - [2025 debt service](data/debt_service_2025.csv)
-- [H1 2026 trade](data/trade_h1_2026.csv)
-- [Energy through May 2026](data/energy_may_2026.csv)
-- [Electricity mix](data/electricity_mix_may_2026.csv)
+- [January–November 2026 trade](data/trade_2026_11m.csv)
+- [Energy through October 2026](data/energy_oct_2026.csv)
+- [Electricity mix](data/electricity_mix_oct_2026.csv)
 - [2025 investment](data/investment_2025.csv)
 - [Major projects](data/major_projects.csv)
 - [External liquidity](data/external_liquidity.csv)
@@ -262,7 +264,7 @@ Calculated values are labeled in the CSV files and chart notes.
 - [Water security](data/water_security.csv)
 - [Investment execution](data/investment_execution.csv)
 - [Productive sectors](data/productive_sectors.csv)
-- [Labor-market depth](data/labour_depth_2026q1.csv)
+- [Labor-market depth](data/labour_depth_2026q3.csv)
 - [SOE fiscal risk](data/soe_fiscal_risk.csv)
 - [Critical metric coverage](data/metric_coverage.csv)
 - [Metric health definitions and current assessments](data/metric_health_reference.csv)

@@ -15,3 +15,12 @@ period,indicator,value,unit,status,notes,source
 2026,Outstanding government arrears,NA,TND billion,not published,No current consolidated verified stock found by cut-off,Ministry of Finance should publish
 2026,Outstanding state guarantees,NA,TND billion,not published,Annual ceiling is published but consolidated exposure and expected loss are not,Ministry of Finance should publish
 2026,Capital-budget execution rate,NA,percent,not yet published,No 2026 execution bulletin was available by cut-off,Ministry of Finance should publish monthly
+2027,Revenue and grants,54.280,TND billion,budget law,"Tax revenue TND 49.60bn, non-tax TND 4.33bn, grants TND 0.35bn",2027 Finance Law
+2027,Total expenditure,68.895,TND billion,budget law,Payment appropriations,2027 Finance Law
+2027,Overall budget balance,-14.615,TND billion,budget law,Budget financing requirement shown as negative,2027 Finance Law
+2027,Planned domestic borrowing,19.845,TND billion,budget law,Treasury borrowing resources,2027 Finance Law
+2027,Planned external borrowing,6.877,TND billion,budget law,Treasury borrowing resources,2027 Finance Law
+2027,Planned Treasury resources,1.400,TND billion,budget law,Non-borrowing Treasury resources,2027 Finance Law
+2027,Planned principal repayment,13.307,TND billion,budget law,Domestic TND 6.823bn and external TND 6.484bn,2027 Finance Law
+2027,State-guarantee authorization ceiling,9.000,TND billion,legal ceiling,Annual new-guarantee authorization; not the outstanding stock,2027 Finance Law
+2027,BCT direct facility authorization,9.800,TND billion,legal ceiling,Zero-interest facilities repayable over 15 years with a three-year grace period; authorization is not evidence of use,2027 Finance Law

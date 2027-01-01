@@ -8,7 +8,7 @@ The reform plan operates under uncertainty about energy prices, rainfall, extern
 
 ### Assumptions
 
-- Growth remains near 2.5% in 2026 and gradually rises.
+- Growth remains near 2.3% in 2026 and around 2% in 2027–2028.
 - Summer reliability measures reduce major outages.
 - TEREG and water disburse on schedule.
 - Targeted transfers are operational before price reform.

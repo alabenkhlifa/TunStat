@@ -4,7 +4,7 @@
   <rect width="1000" height="700" fill="#fff"/>
   <style>.t{font:700 25px system-ui;fill:#17212b}.h{font:700 17px system-ui;fill:#17212b}.s{font:13px system-ui;fill:#52606d}.l{font:15px system-ui;fill:#17212b}.v{font:800 22px system-ui;fill:#17212b}.w{font:700 13px system-ui;fill:#fff}.g{stroke:#e2e6ea;stroke-width:1}</style>
   <text x="40" y="44" class="t">Critical economic and service data are still missing</text>
-  <text x="40" y="69" class="s">Coverage of 39 critical metrics at the 29 July 2026 evidence cut-off</text>
+  <text x="40" y="69" class="s">Coverage of 39 critical metrics at the 1 January 2027 evidence cut-off</text>
   <g transform="translate(45 110)">
     <rect width="910" height="54" rx="10" fill="#e7ebee"/>
     <rect width="303" height="54" rx="10" fill="#087e8b"/>

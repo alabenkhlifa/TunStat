@@ -87,18 +87,18 @@ This is a policy proposal, not an estimate of available savings. The formula sho
 
 | KPI | Baseline | 12–18 month target | 2028 target | 2030/35 direction |
 |---|---:|---:|---:|---:|
-| Real GDP growth | 2.5% in 2025; 2.5% WB forecast 2026 | Avoid downside; improve private investment | Above baseline forecast | Sustain >3.5% by 2030; 4–5% ambition by 2035 |
-| Overall fiscal balance | −5.2% GDP in 2025; −6.1% WB forecast 2026 | On published correction path | Below 4% | Toward 3% by 2030 |
-| Public debt | 82.1–82.2% GDP at end-2025 | Stabilize below 84% | Declining | <78% by 2030; <70% ambition by 2035 |
+| Real GDP growth | 2.7% in 2025; 2.3% WB forecast 2026 | Avoid downside; improve private investment | Above baseline forecast | Sustain >3.5% by 2030; 4–5% ambition by 2035 |
+| Overall fiscal balance | −5.3% GDP in 2025; −6.0% WB forecast 2026 | On published correction path | Below 4% | Toward 3% by 2030 |
+| Public debt | 82.1–82.5% GDP at end-2025 | Stabilize below 84% | Declining | <78% by 2030; <70% ambition by 2035 |
 | Arrears | Publish verified stock | No net new arrears | At least 50% reduction | Normal payment terms |
-| Guarantee exposure | TND 7bn 2026 authorization ceiling | Complete registry and expected loss | Declining high-risk concentration | Risk-priced portfolio |
+| Guarantee exposure | TND 9bn 2027 authorization ceiling | Complete registry and expected loss | Declining high-risk concentration | Risk-priced portfolio |
 | Capital execution | Establish comparable baseline | +10 percentage points for priority portfolio | At least 85% | High, without cost inflation |
 
 ### External liquidity and banking
 
 | KPI | Baseline | 12–18 month control | 2028 direction |
 |---|---:|---:|---:|
-| FX reserve cover | 97 import days, 3 July 2026 | Publish financing calendar; avoid disorderly decline | Rebuild a durable buffer |
+| FX reserve cover | 87 import days, end-2026 | Publish financing calendar; avoid disorderly decline | Rebuild a durable buffer |
 | External debt-service coefficient | 16.1% in 2025 | Quarterly stress test | Declining risk concentration |
 | Classified-loan ratio | 14.9% end-2025 | Publish migration and recovery | Sustained decline |
 | Classified-loan coverage | 51.6% end-2025 | Bank-level supervisory plan | Sustained improvement |
@@ -111,15 +111,15 @@ This is a policy proposal, not an estimate of available savings. The formula sho
 |---|---:|---:|---:|
 | Customer-minutes interrupted | Establish 2026 feeder baseline | −25% | −50% |
 | Unserved energy | Establish 2026 baseline | −25% | −50% |
-| Peak reserve reporting | Not found publicly | Daily seasonal reporting | Continuous reporting |
+| Peak reserve reporting | Annual peak 5,089 MW; summer gap estimated at 1,800 MW | Daily seasonal reporting | Continuous reporting |
 | Critical-site backup test | Establish in 30 days | 100% pass or remediation plan | Annual pass |
-| Renewable production share | About 9% Jan–May 2026; TEREG program baseline 5.6% | Commission awarded projects and reconcile definitions | 27% official TEREG target |
+| Renewable production share | About 9% Jan–Oct 2026; TEREG program baseline 5.6% | Commission awarded projects and reconcile definitions | 27% official TEREG target |
 | New solar/wind | Program baseline | Connection milestones | +2.8 GW official TEREG target |
 | STEG cost recovery | 60% TEREG baseline | Measured improvement | 80% TEREG target |
 | Network losses | Publish audited baseline | −1 percentage point | At least −2 points |
-| Energy independence | 34% Jan–May 2026 | Stabilize | Clear improvement |
+| Energy independence | 32% Jan–Oct 2026 | Stabilize | Clear improvement |
 
-Targets for outage reduction and loss reduction are proposed and should be recalibrated from audited baselines. TEREG capacity, renewable-share and cost-recovery figures are official program targets. Its 5.6% renewable baseline is not directly comparable with the January–May 2026 production share without reconciling period and definition.
+Targets for outage reduction and loss reduction are proposed and should be recalibrated from audited baselines. TEREG capacity, renewable-share and cost-recovery figures are official program targets. Its 5.6% renewable baseline is not directly comparable with the January–October 2026 production share without reconciling period and definition.
 
 ### Investment and projects
 
@@ -128,7 +128,7 @@ Targets for outage reduction and loss reduction are proposed and should be recal
 | Declared-to-operational conversion | Not published | Cohort dashboard operating | Annual improvement |
 | Median low-risk permit time | Establish | −50% | Peer benchmark |
 | Grid-connection queue | Not publicly complete | 100% published | Statutory deadlines met |
-| Net FDI | 1.6% GDP WB estimate 2025 | At least forecast trajectory | >2% with diversification |
+| Net FDI | 1.7% GDP WB estimate 2025 | At least forecast trajectory | >2% with diversification |
 | Priority-project capital execution | Establish | +10 points | ≥85% |
 | Contract cost growth | Establish | Every variation published | Median within approved tolerance |
 | Supplier payment time | Establish | <60 days | <30 days |
@@ -137,10 +137,10 @@ Targets for outage reduction and loss reduction are proposed and should be recal
 
 | KPI | Baseline | 18-month target | 2030/35 direction |
 |---|---:|---:|---:|
-| Unemployment | 15.0% Q1 2026 | Downward trend | <12% ambition by 2035 |
-| Youth unemployment | 37.5% | Downward trend | <30% by 2030; <25% ambition by 2035 |
-| Graduate unemployment | 24.2% | Placement-focused programs | Sustained reduction |
-| Female graduate unemployment | 32.0% | Close program access and placement gap | Converge materially |
+| Unemployment | 15.0% Q3 2026 | Downward trend | <12% ambition by 2035 |
+| Youth unemployment | 37.2% | Downward trend | <30% by 2030; <25% ambition by 2035 |
+| Graduate unemployment | 24.6% | Placement-focused programs | Sustained reduction |
+| Female graduate unemployment | 33.2% | Close program access and placement gap | Converge materially |
 | Apprenticeship placement | Establish | ≥70% employed at 6 months in validated programs | Scale only successful programs |
 | Social-transfer payment success | Establish in pilot | ≥95% | ≥98% |
 | Exclusion-error resolution | Establish | 90% within 30 days | 95% |
@@ -153,7 +153,7 @@ Targets for outage reduction and loss reduction are proposed and should be recal
 |---|---:|---:|---:|
 | Potable-water physical losses | 23% project baseline; publish by system | Metering and repair program | Sustained audited decline |
 | Public-irrigation physical losses | 30% project baseline | Audited scheme baselines | Sustained audited decline |
-| Dam filling | About 60% in June 2026 | Monthly storage and allocation reporting | Multi-source resilience |
+| Dam filling | 46% on 23 October 2026 | Monthly storage and allocation reporting | Multi-source resilience |
 | Service interruption | Establish | Public event log | Material reduction |
 | Energy per m³ desalinated | Establish | Published monthly | Declining |
 | Treated-water reuse | Establish | Project pipeline | Increased with quality compliance |

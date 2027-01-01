@@ -1,0 +1,10 @@
+indicator,jan_oct_2025,jan_oct_2026,unit,source
+Primary energy resources,2.851,2.774,Mtoe,"Ministry of Industry, Mines and Energy, October 2026 energy report"
+Primary energy demand,8.134,8.697,Mtoe,"Ministry of Industry, Mines and Energy, October 2026 energy report"
+Energy balance deficit,5.283,5.923,Mtoe,"Ministry of Industry, Mines and Energy, October 2026 energy report"
+Energy independence,35,32,percent,"Ministry of Industry, Mines and Energy, October 2026 energy report"
+Electricity production national,17.489,18.936,TWh,"Ministry of Industry, Mines and Energy, October 2026 energy report"
+Electricity available to local market,19.701,21.293,TWh,"Ministry of Industry, Mines and Energy, October 2026 energy report"
+Electricity imports,2.188,2.331,TWh,"Ministry of Industry, Mines and Energy, October 2026 energy report"
+Energy trade deficit,9.072,12.978,TND_billion,"Ministry of Industry, Mines and Energy, October 2026 energy report"
+Peak electricity demand,4837,5089,MW,"Ministry of Industry, Mines and Energy, October 2026 energy report"

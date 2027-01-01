@@ -27,31 +27,31 @@ Of the 39 critical measures in the coverage audit, 13 had a current public obser
 
 | Block | Latest signal | Risk reading | Most important missing measure |
 |---|---|---|---|
-| External liquidity | Reserves: TND 24.54bn and 97 import days on 3 July 2026 | Buffer declined from 121 days at end-2024 | Monthly external financing and debt-maturity calendar |
+| External liquidity | Reserves: TND 23.17bn and 87 import days at end-2026 | Buffer declined from 121 days at end-2024; current-account deficit reached 4.3% of GDP in January–November 2026 | Monthly external financing and debt-maturity calendar |
 | Banks | NPL ratio 14.9%; solvency 15.1%; LCR 252.8% at end-2025 | System ratios are adequate, but asset quality and public exposure are material | New productive private credit by maturity and borrower type |
-| Fiscal cash | 2026 gross financing need: TND 27.06bn | Large refinancing requirement and domestic-market dependence | Arrears stock, outstanding guarantees and actual BCT-facility use |
-| Households | Food inflation 7.1% in June 2026; 2025 poverty nowcast 16.0% at the USD 8.30 line | Headline disinflation does not remove distributional pressure | Real wages and energy burden by income decile |
-| Electricity | 34% energy independence; 91% gas generation through May | Import dependence and limited visible operating margin | Peak demand, available capacity, reserve, SAIDI, SAIFI and unserved energy |
-| Water | Dam filling near 60% in June; estimated physical losses 23% potable and 30% irrigation | Better rainfall does not repair leakage, groundwater pressure or service inequality | Groundwater balance, interruption duration and quality compliance |
-| Investment | 2025 GFCF TND 26.76bn; FDI TND 3.51bn | Improvement is real, but declarations still lack cohort conversion evidence | Declared-to-operational conversion and public-project execution |
-| Productive sectors | H1 exports TND 34.65bn; tourism receipts TND 3.35bn | Export and tourism inflows help, while energy imports and weak production data limit the view | Export orders, industrial detail and monthly phosphate output |
-| Labor | Employment 3.626m; unemployment 641,700 in Q1 | Employment rose, but access and job quality remain weak | Informality, underemployment, duration and real earnings |
+| Fiscal cash | 2027 borrowing plan: TND 26.72bn; financing need TND 14.62bn | Large refinancing requirement and domestic-market dependence | Arrears stock, outstanding guarantees and actual BCT-facility use |
+| Households | Food inflation 9.0% in November 2026; 2025 poverty nowcast 16.0% at the USD 8.30 line | Headline inflation stayed at 5.6% while food prices accelerated | Real wages and energy burden by income decile |
+| Electricity | 32% energy independence; 91% gas generation through October 2026 | Import dependence and an officially estimated summer capacity gap of about 1,800 MW | Daily available capacity, operating reserve, SAIDI, SAIFI and unserved energy |
+| Water | Dam filling 46% on 23 October 2026; estimated physical losses 23% potable and 30% irrigation | Storage remains seasonal and below the 2025 level; leakage and groundwater pressure persist | Groundwater balance, interruption duration and quality compliance |
+| Investment | 2025 GFCF TND 26.76bn; FDI TND 2.98bn in 9M 2026, up 15.6% | Flows are growing, but declarations still lack cohort conversion evidence | Declared-to-operational conversion and public-project execution |
+| Productive sectors | January–November exports TND 62.28bn, up 7.5%; tourism receipts TND 8.07bn to 20 December | Exports and tourism grew, but energy imports widened the trade deficit | Export orders, industrial detail and monthly phosphate output |
+| Labor | Employment 3.569m; unemployment 631,900 (15.0%) in Q3 2026 | Employment was nearly flat while unemployment rose slightly | Informality, underemployment, duration and real earnings |
 | SOEs | Bank credit to public enterprises TND 16.60bn | Fiscal, banking and supplier risks are connected but not consolidated | Entity-level debt, guarantees, transfers and cross-arrears |
 
 ## 1. External liquidity
 
 ![External liquidity](charts/external-liquidity-2026.svg)
 
-Net foreign-exchange reserves declined from TND 27.33bn and 121 import days at end-2024 to TND 25.12bn and 106 days at end-2025. The latest reviewed observation, 3 July 2026, was TND 24.54bn and 97 days. The fall does not by itself prove a balance-of-payments crisis, but it reduces the space available to absorb an energy-price shock, weak tourism season, delayed external loan or unusually heavy maturity period.
+Net foreign-exchange reserves declined from TND 27.33bn and 121 import days at end-2024 to TND 25.12bn and 106 days at end-2025, then to TND 23.17bn and 87 days at end-2026. The current-account deficit widened to TND 8.02bn, or 4.3% of GDP, in January–November 2026, against TND 3.48bn and 2.0% a year earlier. The fall does not by itself prove a balance-of-payments crisis, but it reduces the space available to absorb an energy-price shock, weak tourism season, delayed external loan or unusually heavy maturity period.
 
 Foreign-currency earners remain important:
 
-- workers’ income receipts reached TND 11.44bn in 2025, up 15.2%;
-- the financial-transfer component reached TND 8.79bn;
-- tourism receipts reached TND 3.35bn in the first half of 2026, about 4.4% above the same period of 2025; and
-- combined tourism receipts and workers’ remittances exceeded TND 9bn by 20 July 2026.
+- workers’ income receipts reached TND 11.44bn in 2025, up 15.2%, and TND 8.77bn to 20 December 2026;
+- the 2025 financial-transfer component reached TND 8.79bn;
+- tourism receipts reached TND 8.07bn to 20 December 2026, about 2.0% above the same period of 2025; and
+- external debt service fell to TND 10.65bn to 20 December 2026, from TND 12.02bn a year earlier.
 
-The 2025 current-account deficit was estimated at 2.3% of GDP by the BCT. The World Bank’s estimate is 2.4%, which illustrates a normal timing and methodology difference. Long-term external debt stood at TND 68.16bn at end-2025, while long-term external debt service during the year was TND 12.45bn.
+The 2025 current-account deficit was estimated at 2.3% of GDP by the BCT. The World Bank’s estimate is 2.4%, which illustrates a normal timing and methodology difference. Long-term external debt stood at TND 68.16bn at end-2025, while long-term external debt service during the year was TND 12.45bn. On 30 December 2026 the BCT held its policy rate at 7.00% and raised the required reserve ratio from 3% to 10%.
 
 ### Required monthly view
 
@@ -102,19 +102,20 @@ The BCT should add:
 
 Provisional 2025 execution recorded TND 49.70bn of revenue and grants and TND 58.47bn of expenditure. The overall deficit was TND 8.98bn. After adding back TND 6.46bn of interest, the calculated primary deficit was about TND 2.52bn.
 
-The 2026 financing plan is large:
+The 2027 financing plan is large:
 
 | Financing item | TND bn |
 |---|---:|
-| Gross government financing need | 27.064 |
-| Planned domestic financing | 19.056 |
-| Planned external financing | 6.808 |
-| Planned Treasury resources | 1.200 |
-| Public debt service | 23.057 |
+| Budget financing need | 14.615 |
+| Planned domestic borrowing | 19.845 |
+| Planned external borrowing | 6.877 |
+| Planned Treasury resources | 1.400 |
+| Principal repayment | 13.307 |
+| Interest | 8.000 |
 
-The Finance Law authorizes up to TND 7bn of new state guarantees and a TND 11bn direct BCT facility. These are legal ceilings. They are not evidence that the full amounts have been issued or drawn.
+The 2027 Finance Law authorizes up to TND 9bn of new state guarantees and a TND 9.8bn direct BCT facility. These are legal ceilings. They are not evidence that the full amounts have been issued or drawn.
 
-The current public dashboard does not show a consolidated arrears stock, actual BCT-facility drawdown, outstanding guarantee stock, expected guarantee loss or a 2026 capital-execution rate. These omissions prevent a complete assessment of the government’s cash position and fiscal risks.
+The current public dashboard does not show a consolidated arrears stock, actual BCT-facility drawdown, outstanding guarantee stock, expected guarantee loss or a 2026 annual capital-execution rate. These omissions prevent a complete assessment of the government’s cash position and fiscal risks.
 
 ### Minimum fiscal-risk publication
 
@@ -135,9 +136,9 @@ Quarterly reports should reconcile government, social-fund, SOE and supplier cla
 
 ![Jobs and welfare](charts/jobs-and-welfare-2026.svg)
 
-The World Bank nowcasts poverty at the USD 8.30-a-day line at 16.0% in 2025, down from 16.6% in 2024, and forecasts 15.7% in 2026. This is a modeled series at 2021 purchasing-power parity, not Tunisia’s national poverty line.
+The World Bank nowcasts poverty at the USD 8.30-a-day line at 16.0% in 2025, down from 16.6% in 2024, and forecasts 15.7% in 2026 and 15.4% in 2027. This is a modeled series at 2021 purchasing-power parity, not Tunisia’s national poverty line.
 
-Real private consumption was estimated to grow 4.3% in 2025 and is forecast to slow to 2.4% in 2026. June headline inflation was 5.3%, but food inflation was 7.1%. That gap matters because lower-income households spend more of their budget on food.
+Real private consumption was estimated to grow 1.9% in 2025 and is forecast to grow 2.9% in 2026. November headline inflation was 5.6%, but food inflation was 9.0% (food and beverages 8.6%). That gap matters because lower-income households spend more of their budget on food.
 
 No current public economy-wide real-wage index, household energy burden by income decile, regional food-inflation series or current consumption distribution was found. This is a critical weakness for subsidy and tariff reform. A national average can improve while a vulnerable group loses purchasing power.
 
@@ -154,12 +155,12 @@ Before an electricity, fuel, food or water price adjustment:
 
 ## 5. Electricity reliability
 
-The energy dashboard shows structural vulnerability: energy independence fell to 34% through May 2026, and natural gas supplied about 91% of domestic electricity generation. The TEREG program aims to raise renewable energy from its program baseline of 5.6% to 27% by 2028, add 2.8 GW of solar and wind, and improve STEG cost recovery from 60% to 80%.
+The energy dashboard shows structural vulnerability: energy independence fell to 32% through October 2026, and natural gas supplied about 91% of domestic electricity generation while renewables supplied about 9%. The Energy Ministry records a peak of 5,089 MW through October, and the Economy Minister told Parliament that summer demand reached about 6,000 MW against 4,200 MW available, a gap of about 1,800 MW. The TEREG program aims to raise renewable energy from its program baseline of 5.6% to 27% by 2028, add 2.8 GW of solar and wind, and improve STEG cost recovery from 60% to 80%.
 
 Those targets do not measure daily reliability. The following current national series were not found publicly:
 
-- peak demand;
-- available generation at peak;
+- daily peak demand and available capacity;
+- operating reserve at peak;
 - operating reserve margin;
 - forced generation outages;
 - SAIDI and SAIFI;
@@ -178,7 +179,7 @@ STEG should publish a daily system card with peak demand, available generation, 
 
 ![Water security](charts/water-security-2026.svg)
 
-The national dam filling rate was estimated at about 60% in June 2026. This is an improvement in available surface storage, not a full measure of water security. Project documents estimate that about 23% of potable water and 30% of water in public irrigation schemes do not reach consumers because of leakage.
+The national dam filling rate was 46% on 23 October 2026, with November reports above 40%. This is a measure of available surface storage, not a full measure of water security. Project documents estimate that about 23% of potable water and 30% of water in public irrigation schemes do not reach consumers because of leakage.
 
 Desalination contributes about 2% of current water supply and treated-wastewater reuse about 1%. The approved US$332.5m first phase of the Water Security and Resilience Program includes:
 
@@ -203,7 +204,7 @@ The 2025 sector split was:
 - collective equipment: TND 4.39bn, 16.4%; and
 - agriculture: TND 1.31bn, 4.9%.
 
-Realized FDI increased from TND 2.70bn in 2024 to TND 3.51bn in 2025. FDI excluding energy was linked to 921 operations and 14,085 reported jobs. First-quarter 2026 FDI reached TND 824.4m, up 17.2% year on year.
+Realized FDI increased from TND 2.70bn in 2024 to TND 3.51bn in 2025. FDI excluding energy was linked to 921 operations and 14,085 reported jobs in 2025. In the first nine months of 2026 FDI reached TND 2.98bn, up 15.6%, with 710 non-energy operations and 11,363 reported jobs; 11-month international investment reached TND 3.51bn.
 
 Declared investment reached TND 8.36bn in 2025, but it cannot be divided by realized FDI to produce a valid conversion rate: the concepts, investors and project cohorts differ. Tunisia needs a project identifier that follows a declaration through permit, financing, construction, operation, employment and export results.
 
@@ -211,13 +212,14 @@ Declared investment reached TND 8.36bn in 2025, but it cannot be divided by real
 
 The main current signals are mixed:
 
-- H1 2026 merchandise exports reached TND 34.65bn, up 9%;
-- H1 tourism receipts reached TND 3.35bn;
+- January–November 2026 merchandise exports reached TND 62.28bn, up 7.5%;
+- tourism receipts reached TND 8.07bn to 20 December 2026;
 - 2025 workers’ income receipts reached TND 11.44bn;
-- phosphate and derivative exports rose 15% in 2025; and
-- the 2026 commercial-phosphate production target is 5.3 million tonnes.
+- phosphate and derivative exports fell 17.3% in January–November 2026;
+- the 2026 commercial-phosphate production target is 5.3 million tonnes; and
+- industrial production rose 1.5% in Q2 2026.
 
-Targets are not output. A consistent monthly physical-production series for phosphate was not found in the reviewed public sources. The INS publishes an industrial-production release calendar, but a stable May value was not retrieved from the reviewed page. Current national tourism receipts are available, while arrivals and overnight stays were not available at the same freshness from the reviewed ONTT source.
+Targets are not output. A consistent monthly physical-production series for phosphate was not found in the reviewed public sources. Current national tourism receipts are available, while arrivals and overnight stays were not available at the same freshness from the reviewed ONTT source.
 
 The production dashboard should join:
 
@@ -231,17 +233,20 @@ The production dashboard should join:
 
 ## 9. Labor-market depth
 
-The first quarter of 2026 had:
+The third quarter of 2026 had:
 
-- labor force: 4.268 million;
-- employment: 3.626 million, up 16,500 from the previous quarter;
-- unemployment: 641,700, down 3,500;
-- participation: 45.9%;
-- female share of employment: 30.2%;
-- urban unemployment: 14.4%; and
-- rural unemployment: 16.5%.
+- labor force: 4.201 million;
+- employment: 3.569 million, up 1,300 from the previous quarter;
+- unemployment: 631,900, up 9,500;
+- unemployment rate: 15.0%;
+- participation: 44.6%;
+- female share of employment: 29.3%;
+- youth unemployment: 37.2%;
+- graduate unemployment: 24.6%, including 33.2% for women;
+- urban unemployment: 14.9%; and
+- rural unemployment: 15.4%.
 
-Services employed 52.9% of workers, manufacturing 19.0%, agriculture and fishing 15.7%, and non-manufacturing activities 12.3%.
+Services employed 53.9% of workers, manufacturing 19.5%, agriculture and fishing 13.1%, and non-manufacturing activities 13.5%.
 
 The quarterly survey still needs a public companion dashboard for informality, time-related underemployment, long-term unemployment, median real earnings and regional job quality. The unemployment rate alone does not identify workers who have too few hours, unstable work or declining purchasing power.
 
@@ -315,25 +320,27 @@ These are monitoring triggers, not automatic policy rules. Each alert should lea
 - [Water security](data/water_security.csv)
 - [Investment execution](data/investment_execution.csv)
 - [Productive sectors](data/productive_sectors.csv)
-- [Labor-market depth](data/labour_depth_2026q1.csv)
+- [Labor-market depth](data/labour_depth_2026q3.csv)
 - [SOE fiscal risk](data/soe_fiscal_risk.csv)
 - [Metric coverage audit](data/metric_coverage.csv)
 
 ## Principal sources
 
 - [BCT Annual Report 2025](https://www.bct.gov.tn/bct/siteprod/documents/RA_2025_fr.pdf)
-- [INS employment and unemployment, Q1 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-premier-trimestre-2026)
+- [INS employment and unemployment, Q3 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-troisieme-trimestre-2026)
 - [INS industrial-production release page](https://www.ins.tn/node/493)
 - [Ministry of Finance provisional 2025 budget execution](https://www.finances.gov.tn/sites/default/files/2026-02/R%C3%A9sultats%20provisoires%20de%20l%27ex%C3%A9cution%20du%20Budget%20%C3%A0%20fin%20D%C3%A9cembre%202025.pdf)
-- [World Bank Macro Poverty Outlook, April 2026](https://documents1.worldbank.org/curated/en/099635304152611739/pdf/IDU-5b2c845c-675f-43d2-8411-9d2c38f7624b.pdf)
+- [World Bank Macro Poverty Outlook, October 2026](https://thedocs.worldbank.org/en/doc/65cf93926fdb3ea23b72f277fc249a72-0500042021/related/mpo-tun.pdf)
 - [World Bank TEREG appraisal](https://documents1.worldbank.org/curated/en/099031525065039924/pdf/P507304-161c6028-502c-4281-85b6-9e7f219973d9.pdf)
 - [World Bank Water Security and Resilience Program](https://www.worldbank.org/en/news/press-release/2026/04/01/tunisia-major-push-to-strengthen-water-security-and-resilience)
 - [World Bank irrigation-water project appraisal](https://documents1.worldbank.org/curated/en/099020626172042635/pdf/P511719-ba379039-6898-4c94-ae53-0a713d6fd43a.pdf)
-- [TAP on reserves, 3 July 2026](https://www.tap.info.tn/en/Portal-Headlines/20357134-forex-reserves-drop)
-- [TAP on tourism receipts, H1 2026](https://www.tap.info.tn/en/Portal-Headlines/20383154-tourism-revenues)
-- [TAP on remittances and tourism, 20 July 2026](https://www.tap.info.tn/en/Portal-Economy/20420199-workers)
+- [BCT board release, 30 December 2026](https://www.publicnow.com/view/29786357347E329A60AADB43550E9D23E3A6B7C1?1798710413=)
+- [BCT reserves and tourism to end-2026](https://news-tunisia.tunisienumerique.com/tunisia-tourism-revenue-and-remittances-rise-as-foreign-currency-reserves-fall-to-87-days-of-imports/)
+- [Energy Ministry October 2026 report](https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__octobre_2026.pdf)
 - [TAP on FDI in 2025](https://www.tap.info.tn/en/Portal-Top-News-EN/19985964-tunisia-over-tnd)
-- [TAP on Q1 2026 foreign investment](https://www.tap.info.tn/fr/Portail-%C3%A0-la-Une-FR-top/20168744-hausse-des)
-- [TAP on June 2026 dam filling](https://www.tap.info.tn/en/Portal-Economy/20320889-dam-filling-rate-at)
+- [FIPA 9M 2026 results](https://www.tunisiaonlinenews.com/tunisia-international-investments-exceed-3-billion-dinars-by-end-september-2026/)
+- [International investment 11M 2026](https://www.nessma.tv/en/business/actu/foreign-investments-in-tunisia-up-158-over-11-months/614324)
+- [Dam filling, 23 October 2026](https://www.webdo.tn/fr/actualite/national/barrages-les-reserves-atteignent-1075-milliard-de-metres-cubes/406031/)
+- [2027 Finance Law](https://www.finances.gov.tn/sites/default/files/2026-12/LF2027_compressed.pdf)
 
 All BCT 2025 figures in this chapter are end-period or full-year measures unless stated otherwise. Project targets, forecasts, estimates and calculated values are labeled separately in the CSV files.

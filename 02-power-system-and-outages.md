@@ -1,4 +1,4 @@
-# Power system and the July 2026 outages
+# Power system and the 2026 outages
 
 ## What is known
 
@@ -18,17 +18,19 @@ Sources: [TAP, 18 July](https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%
 
 ## Why the system is vulnerable
 
-![Tunisia energy security through May 2026](charts/energy-security-2026.svg)
+![Tunisia energy security through October 2026](charts/energy-security-2026.svg)
 
 ### 1. High dependence on natural gas
 
-Natural gas supplied about 91% of domestic electricity production through May 2026. Solar supplied 8.18%, wind 0.80% and hydro 0.04%. This concentration means that domestic gas production, pipeline gas, fuel prices, payment capacity and gas-fired plant availability affect nearly the entire system at once.
+Natural gas supplied about 91% of domestic electricity production through October 2026. Solar supplied 7.80%, wind 0.60%, hydro 0.07% and fuel and gasoil 0.30%; renewables as a group supplied about 9%. This concentration means that domestic gas production, pipeline gas, fuel prices, payment capacity and gas-fired plant availability affect nearly the entire system at once.
 
-Primary energy resources fell from 1.429 to 1.306 million tonnes of oil equivalent in the first five months of 2026, while demand rose from 3.706 to 3.843 Mtoe. The energy deficit widened 12%, and the independence ratio fell from 39% to 34%. Excluding the transit-gas royalty, the ratio was lower.
+Primary energy resources fell from 2.851 to 2.774 million tonnes of oil equivalent in the first ten months of 2026 (−3%), while demand rose from 8.134 to 8.697 Mtoe (+7%). The energy balance deficit widened 12% to 5.923 Mtoe, and the independence ratio fell from 35% to 32%. Excluding the transit-gas royalty, the ratio was 26%.
 
 ### 2. Imports provide support but not full insurance
 
-Electricity available to the local market reached 8.26 TWh through May, up 4%. Imports from Algeria and Libya were 0.722 TWh, down 15%, and covered about 9% of local-market needs. Interconnection is valuable, but neighboring systems can also be tight during a regional heatwave. Tunisia must plan domestic firm capacity and demand flexibility rather than assuming imports will always be available at the peak.
+Electricity available to the local market reached 21.29 TWh through October, up 8%. Imports from Algeria and Libya were 2.331 TWh, up 6%, and covered about 11% of local-market needs. Interconnection is valuable, but neighboring systems can also be tight during a regional heatwave. Tunisia must plan domestic firm capacity and demand flexibility rather than assuming imports will always be available at the peak.
+
+Official figures now quantify the summer margin. The Energy Ministry records a national peak of 5,089 MW through October, up 5% from 4,837 MW a year earlier. In Parliament on 30 December, the Economy Minister put the summer demand peak at about 6,000 MW against 4,200 MW of available capacity, a gap of about 1,800 MW, and announced about 1,000 MW of additional capacity planned for summer 2027. The two demand figures should be reconciled in the promised post-summer review.
 
 ### 3. Solar output and evening demand are not naturally aligned
 
@@ -178,8 +180,11 @@ Sources: [EIB Team Europe package](https://www.eib.org/en/press/all/2024-205-tea
 | Distribution losses | Publish audited baseline | Reduce at least 2 percentage points by 2028 |
 | Cost recovery | TEREG baseline 60% | TEREG target 80% |
 | New solar and wind | Program baseline | TEREG target +2.8 GW by 2028 |
-| Renewable share of production | About 9% through May 2026; TEREG uses a 5.6% program baseline | 27% by 2028 under the official TEREG target |
+| Renewable share of production | About 9% through October 2026; TEREG uses a 5.6% program baseline | 27% by 2028 under the official TEREG target |
 | Critical sites with tested backup | Establish baseline in 30 days | 100% before summer 2027 |
 | Customer-minutes interrupted | Establish 2026 baseline | −50% by 2028 |
 
-The final two reduction targets are policy proposals. They should be revised after audited baselines are available. The TEREG 5.6% baseline and the roughly 9% January–May 2026 production share refer to different measurement periods or program definitions and should not be treated as a continuous like-for-like series without reconciliation.
+The final two reduction targets are policy proposals. They should be revised after audited baselines are available. The TEREG 5.6% baseline and the roughly 9% January–October 2026 production share refer to different measurement periods or program definitions and should not be treated as a continuous like-for-like series without reconciliation.
+
+
+Updated sources: [Energy Ministry October 2026 report](https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__octobre_2026.pdf), [La Presse on the summer capacity gap and 2027 plan](https://www.lapresse.tn/2026/12/31/electricite-pres-de-1-000-mw-de-capacite-supplementaire-prevus-pour-lete-2027/).

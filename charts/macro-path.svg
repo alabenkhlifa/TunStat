@@ -15,42 +15,42 @@
     <text x="0" y="0" class="st">Real GDP growth (%)</text>
     <line x1="0" y1="155" x2="420" y2="155" class="axis"/><line x1="0" y1="95" x2="420" y2="95" class="g"/><line x1="0" y1="35" x2="420" y2="35" class="g"/>
     <text x="-8" y="159" text-anchor="end" class="a">0</text><text x="-8" y="99" text-anchor="end" class="a">2</text><text x="-8" y="39" text-anchor="end" class="a">4</text>
-    <polyline points="20,149 96,107 172,80" class="actual"/><polyline points="172,80 248,80 324,86 400,86" class="forecast"/>
-    <g class="dot1"><circle cx="20" cy="149" r="5"/><circle cx="96" cy="107" r="5"/><circle cx="172" cy="80" r="5"/></g>
-    <g class="dot2"><circle cx="248" cy="80" r="5"/><circle cx="324" cy="86" r="5"/><circle cx="400" cy="86" r="5"/></g>
-    <text x="20" y="137" text-anchor="middle" class="v">0.2</text><text x="96" y="95" text-anchor="middle" class="v">1.6</text><text x="172" y="68" text-anchor="middle" class="v">2.5</text><text x="248" y="68" text-anchor="middle" class="v">2.5</text><text x="324" y="74" text-anchor="middle" class="v">2.3</text><text x="400" y="74" text-anchor="middle" class="v">2.3</text>
+    <polyline points="20,146 96,104 172,74" class="actual"/><polyline points="172,74 248,86 324,89 400,92" class="forecast"/>
+    <g class="dot1"><circle cx="20" cy="146" r="5"/><circle cx="96" cy="104" r="5"/><circle cx="172" cy="74" r="5"/></g>
+    <g class="dot2"><circle cx="248" cy="86" r="5"/><circle cx="324" cy="89" r="5"/><circle cx="400" cy="92" r="5"/></g>
+    <text x="20" y="134" text-anchor="middle" class="v">0.3</text><text x="96" y="92" text-anchor="middle" class="v">1.7</text><text x="172" y="62" text-anchor="middle" class="v">2.7</text><text x="248" y="74" text-anchor="middle" class="v">2.3</text><text x="324" y="77" text-anchor="middle" class="v">2.2</text><text x="400" y="80" text-anchor="middle" class="v">2.1</text>
   </g>
   <g transform="translate(540 95)">
     <text x="0" y="0" class="st">Average inflation (%)</text>
     <line x1="0" y1="155" x2="420" y2="155" class="axis"/><line x1="0" y1="95" x2="420" y2="95" class="g"/><line x1="0" y1="35" x2="420" y2="35" class="g"/>
     <text x="-8" y="159" text-anchor="end" class="a">0</text><text x="-8" y="99" text-anchor="end" class="a">5</text><text x="-8" y="39" text-anchor="end" class="a">10</text>
-    <polyline points="20,43 96,71 172,87" class="actual"/><polyline points="172,87 248,89 324,101 400,101" class="forecast"/>
+    <polyline points="20,43 96,71 172,87" class="actual"/><polyline points="172,87 248,89 324,95 400,101" class="forecast"/>
     <g class="dot1"><circle cx="20" cy="43" r="5"/><circle cx="96" cy="71" r="5"/><circle cx="172" cy="87" r="5"/></g>
-    <g class="dot2"><circle cx="248" cy="89" r="5"/><circle cx="324" cy="101" r="5"/><circle cx="400" cy="101" r="5"/></g>
-    <text x="20" y="31" text-anchor="middle" class="v">9.3</text><text x="96" y="59" text-anchor="middle" class="v">7.0</text><text x="172" y="75" text-anchor="middle" class="v">5.7</text><text x="248" y="77" text-anchor="middle" class="v">5.5</text><text x="324" y="89" text-anchor="middle" class="v">4.5</text><text x="400" y="89" text-anchor="middle" class="v">4.5</text>
+    <g class="dot2"><circle cx="248" cy="89" r="5"/><circle cx="324" cy="95" r="5"/><circle cx="400" cy="101" r="5"/></g>
+    <text x="20" y="31" text-anchor="middle" class="v">9.3</text><text x="96" y="59" text-anchor="middle" class="v">7.0</text><text x="172" y="75" text-anchor="middle" class="v">5.7</text><text x="248" y="77" text-anchor="middle" class="v">5.5</text><text x="324" y="83" text-anchor="middle" class="v">5.0</text><text x="400" y="89" text-anchor="middle" class="v">4.5</text>
   </g>
   <g transform="translate(40 315)">
     <text x="0" y="0" class="st">Fiscal balance (% of GDP)</text>
     <line x1="0" y1="35" x2="420" y2="35" class="axis"/><line x1="0" y1="95" x2="420" y2="95" class="g"/><line x1="0" y1="155" x2="420" y2="155" class="g"/>
     <text x="-8" y="39" text-anchor="end" class="a">0</text><text x="-8" y="99" text-anchor="end" class="a">−4</text><text x="-8" y="159" text-anchor="end" class="a">−8</text>
-    <polyline points="20,142 96,127 172,113" class="actual"/><polyline points="172,113 248,127 324,103 400,95" class="forecast"/>
-    <g class="dot1"><circle cx="20" cy="142" r="5"/><circle cx="96" cy="127" r="5"/><circle cx="172" cy="113" r="5"/></g>
-    <g class="dot2"><circle cx="248" cy="127" r="5"/><circle cx="324" cy="103" r="5"/><circle cx="400" cy="95" r="5"/></g>
-    <text x="20" y="130" text-anchor="middle" class="v">−7.1</text><text x="96" y="115" text-anchor="middle" class="v">−6.1</text><text x="172" y="101" text-anchor="middle" class="v">−5.2</text><text x="248" y="115" text-anchor="middle" class="v">−6.1</text><text x="324" y="91" text-anchor="middle" class="v">−4.5</text><text x="400" y="83" text-anchor="middle" class="v">−4.0</text>
+    <polyline points="20,145 96,131 172,115" class="actual"/><polyline points="172,115 248,125 324,119 400,106" class="forecast"/>
+    <g class="dot1"><circle cx="20" cy="145" r="5"/><circle cx="96" cy="131" r="5"/><circle cx="172" cy="115" r="5"/></g>
+    <g class="dot2"><circle cx="248" cy="125" r="5"/><circle cx="324" cy="119" r="5"/><circle cx="400" cy="106" r="5"/></g>
+    <text x="20" y="133" text-anchor="middle" class="v">−7.3</text><text x="96" y="119" text-anchor="middle" class="v">−6.4</text><text x="172" y="103" text-anchor="middle" class="v">−5.3</text><text x="248" y="113" text-anchor="middle" class="v">−6.0</text><text x="324" y="107" text-anchor="middle" class="v">−5.6</text><text x="400" y="94" text-anchor="middle" class="v">−4.7</text>
   </g>
   <g transform="translate(540 315)">
     <text x="0" y="0" class="st">Public debt (% of GDP)</text>
     <line x1="0" y1="155" x2="420" y2="155" class="axis"/><line x1="0" y1="95" x2="420" y2="95" class="g"/><line x1="0" y1="35" x2="420" y2="35" class="g"/>
     <text x="-8" y="159" text-anchor="end" class="a">75</text><text x="-8" y="99" text-anchor="end" class="a">80</text><text x="-8" y="39" text-anchor="end" class="a">85</text>
-    <polyline points="20,40 96,36 172,69" class="actual"/><polyline points="172,69 248,55 324,63 400,81" class="forecast"/>
-    <g class="dot1"><circle cx="20" cy="40" r="5"/><circle cx="96" cy="36" r="5"/><circle cx="172" cy="69" r="5"/></g>
-    <g class="dot2"><circle cx="248" cy="55" r="5"/><circle cx="324" cy="63" r="5"/><circle cx="400" cy="81" r="5"/></g>
-    <text x="20" y="28" text-anchor="middle" class="v">84.6</text><text x="96" y="24" text-anchor="middle" class="v">84.9</text><text x="172" y="57" text-anchor="middle" class="v">82.2</text><text x="248" y="43" text-anchor="middle" class="v">83.3</text><text x="324" y="51" text-anchor="middle" class="v">82.7</text><text x="400" y="69" text-anchor="middle" class="v">81.2</text>
+    <polyline points="20,40 96,36 172,65" class="actual"/><polyline points="172,65 248,45 324,58 400,72" class="forecast"/>
+    <g class="dot1"><circle cx="20" cy="40" r="5"/><circle cx="96" cy="36" r="5"/><circle cx="172" cy="65" r="5"/></g>
+    <g class="dot2"><circle cx="248" cy="45" r="5"/><circle cx="324" cy="58" r="5"/><circle cx="400" cy="72" r="5"/></g>
+    <text x="20" y="28" text-anchor="middle" class="v">84.6</text><text x="96" y="24" text-anchor="middle" class="v">84.9</text><text x="172" y="53" text-anchor="middle" class="v">82.5</text><text x="248" y="33" text-anchor="middle" class="v">84.2</text><text x="324" y="46" text-anchor="middle" class="v">83.1</text><text x="400" y="60" text-anchor="middle" class="v">81.9</text>
   </g>
   <g transform="translate(40 522)">
     <line x1="0" y1="0" x2="28" y2="0" class="actual"/><text x="38" y="5" class="a">actual</text>
     <line x1="110" y1="0" x2="138" y2="0" class="forecast"/><text x="148" y="5" class="a">forecast</text>
     <text x="270" y="5" class="a">Years: 2023, 2024, 2025, 2026, 2027, 2028</text>
-    <text x="650" y="5" class="a">Source: World Bank, April 2026</text>
+    <text x="650" y="5" class="a">Source: World Bank, October 2026</text>
   </g>
 </svg>
