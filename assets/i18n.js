@@ -1165,6 +1165,8 @@
     "World Bank October 2026 estimates": "Estimations de la Banque mondiale, octobre 2026",
     "TND 26.36bn": "26,36 Md TND",
     "46%": "46 %",
+    "Improved": "Amélioration",
+    "Worsened": "Dégradation",
   };
 
   const tn = window.tunstatTunisian || {};

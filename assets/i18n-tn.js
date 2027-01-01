@@ -403,6 +403,8 @@ window.tunstatTunisian = {
     "World Bank October 2026 estimates": "تقديرات البنك الدولي أكتوبر 2026",
     "TND 26.36bn": "26.36 مليار دينار",
     "46%": "46%",
+    "Improved": "تحسّن",
+    "Worsened": "تدهور",
 };
 
 Object.assign(window.tunstatTunisian, {
